@@ -19,6 +19,7 @@ playwright/evidence/tests/
 evidence/runs/
 evidence/coverage-computed.json
 evidence/metrics.json
+evidence/project-metrics.json
 
 # Auth and captured runtime artifacts
 playwright/.auth/
