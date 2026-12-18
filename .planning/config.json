@@ -20,7 +20,11 @@
       ".claude/skills/performance-test-case-generator",
       ".claude/skills/usability-test-case-generator"
     ],
-    "gsd-executor": [".claude/skills/test-data-generator"],
-    "gsd-debugger": [".claude/skills/bug-report-generator"]
+    "gsd-executor": [
+      ".claude/skills/test-data-generator"
+    ],
+    "gsd-debugger": [
+      ".claude/skills/bug-report-generator"
+    ]
   }
 }
